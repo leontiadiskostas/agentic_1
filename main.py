@@ -44,7 +44,7 @@ def execute_agent(user_prompt: str) -> str:
     try:
         # The Gemini SDK handles the tool execution loop automatically when tools are provided
         response = client.models.generate_content(
-            model='gemini-1.5-flash',
+            model='gemini-2.5-flash',
             contents=user_prompt,
             config=types.GenerateContentConfig(
                 tools=[scrape_website], # Pass your custom Python functions here
